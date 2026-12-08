@@ -1,0 +1,147 @@
+<section class="hero" data-hero>
+  <div class="wrap hero-in">
+    <div class="hero-copy" data-enter style="--i:0">
+      <h1>Aircon servicing and repair, with the price before the visit</h1>
+      <p class="hero-lead">General servicing, chemical wash, overhaul and gas top-up for Singapore homes. Work out the typical price for your flat here, then send it to us on WhatsApp.</p>
+      <div class="actions">
+        <a class="btn btn-wa" href="{{wa:I'd like a quote for my aircon. My area is:}}">{{icon_wa}}<span>WhatsApp us</span></a>
+        <a class="btn btn-tint" href="#prices">See all prices</a>
+      </div>
+    </div>
+
+    <div class="calc" data-calc data-brand="AirconFix" data-units="2" data-enter style="--i:1">
+      <h2 class="calc-title">Price for your flat</h2>
+      <div class="calc-row">
+        <span class="calc-row-label" id="units-label">Aircon units</span>
+        <div class="stepper" role="group" aria-labelledby="units-label">
+          <button type="button" class="step-btn" data-calc-minus aria-label="One unit fewer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+          <output class="step-count num" data-calc-count aria-live="polite">2</output>
+          <button type="button" class="step-btn" data-calc-plus aria-label="One unit more"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        </div>
+      </div>
+      <div class="calc-services" role="group" aria-label="Service">
+        <button type="button" class="chip" data-service="General servicing" data-min="25" data-max="40" aria-pressed="true">General servicing</button>
+        <button type="button" class="chip" data-service="Chemical wash" data-min="60" data-max="100" aria-pressed="false">Chemical wash</button>
+        <button type="button" class="chip" data-service="Chemical overhaul" data-min="120" data-max="200" aria-pressed="false">Chemical overhaul</button>
+      </div>
+      <div class="calc-result">
+        <p class="calc-out price" data-calc-out aria-live="polite">S$25 to S$40</p>
+        <p class="calc-label" data-calc-label>General servicing, per unit</p>
+      </div>
+      <a class="btn btn-primary calc-link" data-calc-link href="{{wa:I'd like a quote for general servicing. Number of units and my area:}}">{{icon_wa}}<span>Send on WhatsApp</span></a>
+      <div class="calc-other">
+        <span>Something else?</span>
+        <a class="chip chip-link" href="{{wa:my aircon is not cold. My area is:}}">Not cold</a>
+        <a class="chip chip-link" href="{{wa:my aircon is leaking water. My area is:}}">Leaking water</a>
+        <a class="chip chip-link" href="{{wa:I need a gas top-up. My area is:}}">Gas top-up</a>
+        <a class="chip chip-link" href="{{wa:I need an aircon installed. My area is:}}">Install</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap photo-band" data-enter style="--i:2">
+    <img src="/assets/img/home-1600.webp" srcset="/assets/img/home-800.webp 800w, /assets/img/home-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1200px" width="1600" height="900" alt="A technician on a step ladder cleaning a wall-mounted aircon unit in an HDB bedroom, with neighbouring blocks outside" decoding="async" fetchpriority="high">
+  </div>
+</section>
+
+<section class="section prices" id="prices" aria-labelledby="prices-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="prices-h">Aircon prices in Singapore, per unit</h2>
+      <p>Typical ranges for split units in HDB flats and condos. Your price is confirmed on quote before any work starts.</p>
+    </div>
+    <div class="stats">
+      <div class="stat">
+        <p class="stat-figure price">S$25 to S$40</p>
+        <h3>General servicing</h3>
+        <p>Filters, coil and blower cleaned, drain pipe flushed. Every three to four months.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-figure price">S$60 to S$100</p>
+        <h3>Chemical wash</h3>
+        <p>The coil and blower cleaned with a chemical solution, on the wall. About once a year.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-figure price">S$120 to S$200</p>
+        <h3>Chemical overhaul</h3>
+        <p>The fan coil unit taken down and stripped fully. For units that smell, drip or barely cool.</p>
+      </div>
+    </div>
+    <div class="repairs">
+      <h3>Repairs</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Job</th><th scope="col">Typical price</th></tr></thead>
+          <tbody>
+            <tr><td>Gas top-up</td><td>S$50 to S$150</td></tr>
+            <tr><td>Finding and fixing a gas leak</td><td>S$150 to S$350</td></tr>
+            <tr><td>Fan motor, sensor or circuit board</td><td>Quoted after checking</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section problems" id="problems" aria-labelledby="problems-h">
+  <div class="wrap problems-in">
+    <div class="section-head">
+      <h2 id="problems-h">Which service does your aircon need?</h2>
+      <p>Match what you are seeing to the fix that usually works. If it is not here, send us a photo.</p>
+      <img class="side-photo" src="/assets/img/side-1600.webp" srcset="/assets/img/side-800.webp 800w, /assets/img/side-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 480px" width="1600" height="1200" alt="Two aircon condenser units on the ledge outside an HDB flat" loading="lazy" decoding="async">
+    </div>
+    <ul class="symptoms" role="list">
+      <li class="symptom">
+        <h3>Not cold enough</h3>
+        <p>Usually dirty coils or low gas. Start with a chemical wash, and top up the gas only if the pressure reading is low.</p>
+        <a class="text-link" href="{{wa:my aircon is not cold. My area is:}}">Ask about this{{icon_arrow}}</a>
+      </li>
+      <li class="symptom">
+        <h3>Leaking water</h3>
+        <p>Usually a choked drain pipe or a dirty tray. General servicing with a drain flush often fixes it.</p>
+        <a class="text-link" href="{{wa:my aircon is leaking water. My area is:}}">Ask about this{{icon_arrow}}</a>
+      </li>
+      <li class="symptom">
+        <h3>Musty smell</h3>
+        <p>Mould growing in the coil and blower. A chemical wash clears it; a heavy case needs an overhaul.</p>
+        <a class="text-link" href="{{wa:my aircon smells. My area is:}}">Ask about this{{icon_arrow}}</a>
+      </li>
+      <li class="symptom">
+        <h3>Noisy or rattling</h3>
+        <p>A loose cover, a dirty blower wheel or a worn fan motor. It needs a look before it can be priced.</p>
+        <a class="text-link" href="{{wa:my aircon is noisy. My area is:}}">Ask about this{{icon_arrow}}</a>
+      </li>
+      <li class="symptom">
+        <h3>Just due for a service</h3>
+        <p>General servicing every three to four months keeps the airflow up and the power bill down.</p>
+        <a class="text-link" href="{{wa:I'd like to book general servicing. My area is:}}">Ask about this{{icon_arrow}}</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section guides" aria-labelledby="guides-h">
+  <div class="wrap">
+    <div class="section-head section-head-row">
+      <h2 id="guides-h">Aircon guides</h2>
+      <a class="text-link" href="/guides/">All guides{{icon_arrow}}</a>
+    </div>
+    <div class="guide-grid">{{latest_guides}}</div>
+  </div>
+</section>
+
+<section class="section faq-section" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-wrap">
+    <h2 id="faq-h">Questions people ask</h2>
+    <div class="faq">{{faq_items}}</div>
+  </div>
+</section>
+
+<section class="section close" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="close-panel">
+      <h2 id="close-h">Tell us how many units you have</h2>
+      <p>One WhatsApp message with the number of units, what is wrong and your area. We reply with a price range.</p>
+      <a class="btn btn-wa" href="{{wa:I'd like a quote for my aircon. My area is:}}">{{icon_wa}}<span>WhatsApp us</span></a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "aircon-servicing-price-singapore",
+    "title": "Aircon servicing price in Singapore, and how often to book it",
+    "seo_title": "Aircon servicing price in Singapore and how often to service",
+    "description": "Typical Singapore prices for aircon general servicing, chemical wash, overhaul and gas top-up per unit, how often to service, and what to check in a contract.",
+    "lead": "General aircon servicing in Singapore usually costs S$25 to S$40 per unit, so about S$75 to S$120 for a flat with three units. Book it every three to four months if you use the aircon daily, with a chemical wash about once a year.",
+    "category": "Servicing",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "I'd like a quote for aircon servicing. Number of units and my area:",
+    "faq": [
+      [
+        "How much is aircon servicing in Singapore?",
+        "General servicing usually costs S$25 to S$40 per unit. A chemical wash is S$60 to S$100 per unit and a chemical overhaul S$120 to S$200 per unit. Your price is confirmed on quote."
+      ],
+      [
+        "How often should I service my aircon?",
+        "Every three months if it runs most of the day, every three to four months if you use it nightly, and every four to six months for light use. NEA advises checking the filter monthly and an inspection once a year."
+      ],
+      [
+        "Is a yearly servicing contract worth it?",
+        "If you would book three or four services a year anyway, a contract usually lowers the price per visit. Check how many visits and units it covers and whether a chemical wash is included."
+      ],
+      [
+        "Does servicing include the outdoor unit?",
+        "General servicing focuses on the indoor units. A quick check of the outdoor unit is often included; ask when you book."
+      ]
+    ],
+    "image_alt": "Gloved hands sliding a dusty filter out of a wall-mounted aircon unit"
+  },
+  {
+    "slug": "aircon-leaking-water",
+    "title": "Aircon leaking water: causes, quick checks and cost to fix",
+    "seo_title": "Aircon leaking water in Singapore: causes, checks and cost",
+    "description": "Why a split aircon drips water indoors, four checks you can do yourself, when to switch it off, and what the fix usually costs in Singapore.",
+    "lead": "An aircon leaking water indoors usually has a choked drain pipe or a dirty tray. General servicing with a drain flush, about S$25 to S$40 per unit in Singapore, fixes most cases. A dirty coil needs a chemical wash at S$60 to S$100.",
+    "category": "Repairs",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "my aircon is leaking water. My area is:",
+    "faq": [
+      [
+        "Is a leaking aircon dangerous?",
+        "The water itself is not, but it can damage walls, ceilings and anything below, and drip onto power points. Switch the unit off at the isolator until it is checked."
+      ],
+      [
+        "Why does my aircon only leak at night?",
+        "It runs longer and colder at night, so it makes more water. A partly choked drain copes in the day but overflows after a few hours."
+      ],
+      [
+        "Can low gas make an aircon leak water?",
+        "Yes. Low gas can make the coil freeze, and when the ice melts it overflows the tray. If the unit is also weak at cooling, mention it when you ask for a quote."
+      ],
+      [
+        "Is water dripping outside normal?",
+        "Yes. Water from the drain pipe's outlet, outside or at a floor trap, is the aircon working normally. Only water from the indoor unit is a problem."
+      ]
+    ],
+    "image_alt": "Water dripping from a wall-mounted aircon unit down the wall, with a basin on the floor"
+  },
+  {
+    "slug": "aircon-chemical-wash-price",
+    "title": "Aircon chemical wash: price, what it covers, and when you need an overhaul",
+    "seo_title": "Aircon chemical wash price in Singapore, and chemical overhaul",
+    "description": "What an aircon chemical wash and a chemical overhaul each cost in Singapore, what each one involves, and the signs that tell you which to book.",
+    "lead": "An aircon chemical wash in Singapore usually costs S$60 to S$100 per unit and cleans the coil and blower while the unit stays on the wall. A chemical overhaul costs S$120 to S$200 per unit and strips the indoor unit down. Most units need a wash; neglected ones need the overhaul.",
+    "category": "Servicing",
+    "date": "2026-12-15",
+    "modified": "2026-12-15",
+    "wa_msg": "I'd like a quote for an aircon chemical wash. Number of units and my area:",
+    "faq": [
+      [
+        "How much is an aircon chemical wash in Singapore?",
+        "Usually S$60 to S$100 per wall-mounted unit. Ceiling cassette units cost more. Your price is confirmed on quote."
+      ],
+      [
+        "How long does a chemical overhaul take?",
+        "Usually one to two hours per unit, because the fan coil is taken down, stripped, soaked and put back together."
+      ],
+      [
+        "How often do I need a chemical wash?",
+        "About once a year for most homes, on top of general servicing every three to four months."
+      ],
+      [
+        "Is an overhaul worth it on an old unit?",
+        "If the unit is over ten years old and also needs gas or parts, compare the total against a new, more efficient unit before paying for an overhaul."
+      ]
+    ],
+    "image_alt": "An aircon coil being rinsed, with a catch bag funnelling dirty water into a pail"
+  }
+]

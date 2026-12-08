@@ -1,0 +1,55 @@
+{
+  "brand": "AirconFix",
+  "domain": "airconfix.sg",
+  "url": "https://airconfix.sg",
+  "wa": "6586115854",
+  "ga4": "",
+  "theme_color": "#f9fbfd",
+  "fonts": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500&family=Hanken+Grotesk:wght@400;500&display=swap",
+  "faq_icon": "chevron",
+  "fab_label": "WhatsApp us",
+  "fab_msg": "I'd like a quote for my aircon. My area is:",
+  "home_guides": 3,
+  "home": {
+    "title": "Aircon servicing in Singapore with prices up front | AirconFix",
+    "description": "Aircon servicing, chemical wash, overhaul and gas top-up for Singapore homes. Work out the typical price for your flat, then send one WhatsApp message."
+  },
+  "guides_index": {
+    "title": "Aircon cost guides for Singapore homes | AirconFix",
+    "description": "Plain guides to aircon servicing, chemical wash and repair prices in Singapore, and how to tell which service you need.",
+    "h1": "Aircon guides",
+    "intro": "What aircon servicing and repairs cost in Singapore, which service fixes which problem, and how often to book it."
+  },
+  "guide_cta": {
+    "title": "Want a price for your units?",
+    "text": "Tell us how many units you have and what is wrong on WhatsApp. We will reply with a price range.",
+    "label": "Get a quote on WhatsApp"
+  },
+  "guide_faq_heading": "Common questions",
+  "related_heading": "More aircon guides",
+  "guides_empty": "New aircon guides are on the way. Check back soon.",
+  "llms_summary": "AirconFix publishes typical Singapore prices for home aircon servicing, chemical wash, chemical overhaul and gas top-up, and takes enquiries on WhatsApp. Prices are typical ranges, confirmed on quote.",
+  "faq": [
+    [
+      "How much is aircon servicing in Singapore?",
+      "General servicing usually costs S$25 to S$40 per unit. A chemical wash is S$60 to S$100 per unit and a chemical overhaul S$120 to S$200 per unit. Your price is confirmed on quote."
+    ],
+    [
+      "How often should I service my aircon?",
+      "If you use it every day, general servicing every three to four months, with a chemical wash about once a year. Less often if you only use it at night."
+    ],
+    [
+      "What is the difference between a chemical wash and an overhaul?",
+      "A chemical wash cleans the coil and parts while the unit stays on the wall. An overhaul takes the fan coil unit down and strips it fully, for units that are very dirty, smelly or barely cooling."
+    ],
+    [
+      "Why is my aircon leaking water?",
+      "Most often the drain pipe is choked or the tray is dirty. Turn the unit off, wipe up the water, and send us a photo of where it drips."
+    ],
+    [
+      "What should I send on WhatsApp?",
+      "How many units you have, the brand if you know it, what the problem is, and your area. A photo of the indoor unit helps."
+    ]
+  ],
+  "og_image": "/assets/img/home-og.jpg"
+}
