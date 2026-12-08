@@ -1,35 +1,5 @@
 [
   {
-    "slug": "aircon-servicing-price-singapore",
-    "title": "Aircon servicing price in Singapore, and how often to book it",
-    "seo_title": "Aircon servicing price in Singapore and how often to service",
-    "description": "Typical Singapore prices for aircon general servicing, chemical wash, overhaul and gas top-up per unit, how often to service, and what to check in a contract.",
-    "lead": "General aircon servicing in Singapore usually costs S$25 to S$40 per unit, so about S$75 to S$120 for a flat with three units. Book it every three to four months if you use the aircon daily, with a chemical wash about once a year.",
-    "category": "Servicing",
-    "date": "2026-12-08",
-    "modified": "2026-12-08",
-    "wa_msg": "I'd like a quote for aircon servicing. Number of units and my area:",
-    "faq": [
-      [
-        "How much is aircon servicing in Singapore?",
-        "General servicing usually costs S$25 to S$40 per unit. A chemical wash is S$60 to S$100 per unit and a chemical overhaul S$120 to S$200 per unit. Your price is confirmed on quote."
-      ],
-      [
-        "How often should I service my aircon?",
-        "Every three months if it runs most of the day, every three to four months if you use it nightly, and every four to six months for light use. NEA advises checking the filter monthly and an inspection once a year."
-      ],
-      [
-        "Is a yearly servicing contract worth it?",
-        "If you would book three or four services a year anyway, a contract usually lowers the price per visit. Check how many visits and units it covers and whether a chemical wash is included."
-      ],
-      [
-        "Does servicing include the outdoor unit?",
-        "General servicing focuses on the indoor units. A quick check of the outdoor unit is often included; ask when you book."
-      ]
-    ],
-    "image_alt": "Gloved hands sliding a dusty filter out of a wall-mounted aircon unit"
-  },
-  {
     "slug": "aircon-leaking-water",
     "title": "Aircon leaking water: causes, quick checks and cost to fix",
     "seo_title": "Aircon leaking water in Singapore: causes, checks and cost",
@@ -60,6 +30,36 @@
     "image_alt": "Water dripping from a wall-mounted aircon unit down the wall, with a basin on the floor"
   },
   {
+    "slug": "aircon-servicing-price-singapore",
+    "title": "Aircon servicing price in Singapore, and how often to book it",
+    "seo_title": "Aircon servicing price in Singapore and how often to service",
+    "description": "Typical Singapore prices for aircon general servicing, chemical wash, overhaul and gas top-up per unit, how often to service, and what to check in a contract.",
+    "lead": "General aircon servicing in Singapore usually costs S$25 to S$40 per unit, so about S$75 to S$120 for a flat with three units. Book it every three to four months if you use the aircon daily, with a chemical wash about once a year.",
+    "category": "Servicing",
+    "date": "2026-12-08",
+    "modified": "2026-12-08",
+    "wa_msg": "I'd like a quote for aircon servicing. Number of units and my area:",
+    "faq": [
+      [
+        "How much is aircon servicing in Singapore?",
+        "General servicing usually costs S$25 to S$40 per unit. A chemical wash is S$60 to S$100 per unit and a chemical overhaul S$120 to S$200 per unit. Your price is confirmed on quote."
+      ],
+      [
+        "How often should I service my aircon?",
+        "Every three months if it runs most of the day, every three to four months if you use it nightly, and every four to six months for light use. NEA advises checking the filter monthly and an inspection once a year."
+      ],
+      [
+        "Is a yearly servicing contract worth it?",
+        "If you would book three or four services a year anyway, a contract usually lowers the price per visit. Check how many visits and units it covers and whether a chemical wash is included."
+      ],
+      [
+        "Does servicing include the outdoor unit?",
+        "General servicing focuses on the indoor units. A quick check of the outdoor unit is often included; ask when you book."
+      ]
+    ],
+    "image_alt": "Gloved hands sliding a dusty filter out of a wall-mounted aircon unit"
+  },
+  {
     "slug": "aircon-chemical-wash-price",
     "title": "Aircon chemical wash: price, what it covers, and when you need an overhaul",
     "seo_title": "Aircon chemical wash price in Singapore, and chemical overhaul",
@@ -88,5 +88,275 @@
       ]
     ],
     "image_alt": "An aircon coil being rinsed, with a catch bag funnelling dirty water into a pail"
+  },
+  {
+    "slug": "aircon-not-cold",
+    "title": "Aircon not cold: causes, quick checks and what the fix costs",
+    "seo_title": "Aircon not cold in Singapore: causes, checks and repair cost",
+    "description": "Why your aircon is running but not cold, the checks to do before calling anyone, and typical Singapore prices for each fix, from servicing to gas and compressor repairs.",
+    "lead": "An aircon that runs but is not cold is most often just dirty: a clogged filter or coil, fixed by servicing at S$25 to S$40 per unit or a chemical wash at S$60 to S$100. Low refrigerant gas costs S$50 to S$150 to top up. A failed compressor or circuit board costs much more, so check the simple causes first.",
+    "category": "Repairs",
+    "date": "2026-12-18",
+    "wa_msg": "my aircon is running but not cold. Brand, number of units and my area:",
+    "faq": [
+      [
+        "Why is my aircon running but not cold?",
+        "Most often the filter or coil is clogged with dust, which blocks airflow. Other causes are low refrigerant gas, a dirty outdoor condenser, a faulty sensor or capacitor, or a failing compressor."
+      ],
+      [
+        "How much does it cost to fix an aircon that is not cold?",
+        "Servicing costs S$25 to S$40 per unit and a chemical wash S$60 to S$100. A gas top-up is S$50 to S$150, a capacitor or sensor S$80 to S$200, and a compressor S$500 to S$1,500. Your price is confirmed on quote."
+      ],
+      [
+        "Is it the gas if my aircon is not cold?",
+        "Not usually. Refrigerant is sealed in and does not get used up, so low gas means there is a leak. Dirt is far more common. Ice on the pipes or the indoor coil can point to low gas, but also to a blocked filter."
+      ],
+      [
+        "Should I keep running an aircon that is not cold?",
+        "Not for long. If the outdoor unit's fan or compressor is not running, or you see ice, switch it off. Running a struggling unit can damage the compressor."
+      ]
+    ],
+    "image_alt": "A wall-mounted aircon in an HDB bedroom with its front panel lifted and a dusty filter visible",
+    "modified": "2026-12-18"
+  },
+  {
+    "slug": "aircon-gas-top-up-price",
+    "title": "Aircon gas top-up price, and when it is really a leak",
+    "seo_title": "Aircon gas top-up price in Singapore, and leak repair",
+    "description": "What an aircon gas top-up costs in Singapore, how to tell if your unit really needs gas, why a leak must be fixed first, and what a proper job includes.",
+    "lead": "An aircon gas top-up in Singapore usually costs S$50 to S$150 per unit. But refrigerant does not get used up, so a unit that is low on gas has a leak. Finding and fixing the leak costs about S$100 to S$300, and a full recharge after repair S$150 to S$300.",
+    "category": "Repairs",
+    "date": "2026-12-22",
+    "wa_msg": "my aircon may need gas. Brand, number of units and my area:",
+    "faq": [
+      [
+        "How much does an aircon gas top-up cost in Singapore?",
+        "Usually S$50 to S$150 per unit, depending on the refrigerant type and how much is needed. Leak detection and repair costs about S$100 to S$300 more. Your price is confirmed on quote."
+      ],
+      [
+        "How often does an aircon need gas?",
+        "In theory, never. Refrigerant circulates in a sealed loop. If a unit needs gas, it has a leak, often at a flare joint or a corroded pipe."
+      ],
+      [
+        "How do I know if my aircon needs gas?",
+        "Common signs are air that is only slightly cool despite clean filters, ice or frost on the copper pipes, and a hissing sound. A technician confirms it by measuring the pressure with gauges."
+      ],
+      [
+        "Which gas does my aircon use?",
+        "Most units sold in Singapore in recent years use R32. Older units often use R410A, and very old ones R22. The type is printed on the outdoor unit's label, and it cannot be mixed."
+      ]
+    ],
+    "image_alt": "Two aircon condenser units on an HDB aircon ledge with insulated copper pipes running into the wall",
+    "modified": "2026-12-22"
+  },
+  {
+    "slug": "aircon-repair-cost",
+    "title": "Aircon repair cost in Singapore: common faults and typical prices",
+    "seo_title": "Aircon repair cost in Singapore: typical prices for common faults",
+    "description": "Typical Singapore prices for common aircon repairs, from capacitors and sensors to circuit boards, fan motors and compressors, and how to decide between repair and replacement.",
+    "lead": "Most aircon repairs in Singapore cost S$80 to S$450, such as a capacitor, sensor, drain pump, fan motor or circuit board. A compressor costs S$500 to S$1,500. Many problems that look like a breakdown are cured by servicing at S$25 to S$40 per unit, so diagnosis comes first.",
+    "category": "Repairs",
+    "date": "2026-12-25",
+    "wa_msg": "my aircon needs repair. Brand, the problem, and my area:",
+    "faq": [
+      [
+        "How much does aircon repair cost in Singapore?",
+        "Most part repairs cost S$80 to S$450, including the part and labour. A compressor replacement costs S$500 to S$1,500. Many technicians charge an inspection fee of S$30 to S$80 that is waived if you go ahead. Your price is confirmed on quote."
+      ],
+      [
+        "Is it worth repairing an old aircon?",
+        "For small parts, yes. For a compressor or circuit board on a unit over about ten years old, compare the repair with a new, more efficient system before deciding."
+      ],
+      [
+        "What do aircon error codes mean?",
+        "Each brand uses its own codes. Note the code and the brand and model, and send them with your enquiry. They point the technician to the right part before the visit."
+      ],
+      [
+        "Does my aircon warranty cover repairs?",
+        "Many brands cover parts for one to five years and compressors longer, often on condition of regular servicing. Check your warranty card before booking an outside technician."
+      ]
+    ],
+    "image_alt": "An aircon technician's hands removing the front cover of a wall-mounted unit to reach the circuit board",
+    "modified": "2026-12-25"
+  },
+  {
+    "slug": "aircon-compressor-not-working",
+    "title": "Aircon compressor not working: signs, repair cost and when to replace",
+    "seo_title": "Aircon compressor not working in Singapore: repair and replacement cost",
+    "description": "How to tell if your aircon compressor has failed, the cheaper parts that cause the same symptoms, and typical Singapore prices for compressor repair and replacement.",
+    "lead": "Replacing an aircon compressor in Singapore usually costs S$500 to S$1,500, depending on the system size and brand. But many compressor problems are caused by a cheaper part, such as a capacitor at S$80 to S$180 or a contactor or circuit board. Confirm the diagnosis before paying for a compressor.",
+    "category": "Repairs",
+    "date": "2026-12-29",
+    "wa_msg": "my aircon compressor may not be working. Brand, system and my area:",
+    "faq": [
+      [
+        "How much does it cost to replace an aircon compressor in Singapore?",
+        "Usually S$500 to S$1,500, including the compressor, labour, vacuum and gas. Larger multi-split systems cost more. Your price is confirmed on quote."
+      ],
+      [
+        "How do I know if my aircon compressor is spoilt?",
+        "Signs include the outdoor unit humming without starting, tripping the power, very loud knocking, or air that never gets cold although the fan runs. A technician confirms it by testing the windings and current draw."
+      ],
+      [
+        "Can a compressor be repaired instead of replaced?",
+        "The compressor itself is sealed and is replaced, not repaired. But the parts that start and protect it, such as the capacitor, contactor and overload relay, can be replaced cheaply."
+      ],
+      [
+        "Is it worth replacing the compressor on an old aircon?",
+        "On a unit over about ten years old, a new compressor costs a large share of a new system. Compare both, and check whether the compressor is still under the brand's warranty."
+      ]
+    ],
+    "image_alt": "An aircon outdoor condenser unit with its side panel removed, showing the compressor inside",
+    "modified": "2026-12-29"
+  },
+  {
+    "slug": "aircon-installation-price",
+    "title": "Aircon installation price in Singapore: System 1 to System 4",
+    "seo_title": "Aircon installation price in Singapore: System 1 to System 4 costs",
+    "description": "Typical Singapore prices for installing a new aircon system, from System 1 to System 4, what is included, what adds to the cost, and HDB rules to know first.",
+    "lead": "A new aircon installed in a Singapore flat usually costs S$1,000 to S$1,800 for a System 1, S$2,500 to S$4,000 for a System 3, and S$3,000 to S$5,000 for a System 4, including the units and standard installation. Removing old units, new trunking and long pipe runs add to that.",
+    "category": "Installation",
+    "date": "2027-01-01",
+    "wa_msg": "I'd like a quote to install a new aircon. System size, and my area:",
+    "faq": [
+      [
+        "How much does it cost to install aircon in an HDB flat?",
+        "A System 3 for a 4-room HDB flat typically costs S$2,500 to S$4,000 with installation, and a System 4 S$3,000 to S$5,000, depending on brand, model and energy rating. Your price is confirmed on quote."
+      ],
+      [
+        "What is included in standard aircon installation?",
+        "Usually mounting the indoor and outdoor units, a set length of copper piping, insulation, drain pipe, trunking and wiring from the isolator. Extra piping, new power points and dismantling old units are often charged separately."
+      ],
+      [
+        "What does System 3 mean?",
+        "It means one outdoor unit serving three indoor units. A System 4 serves four. Multi-split systems save ledge space and are common in HDB flats."
+      ],
+      [
+        "Do I need HDB approval to install an aircon?",
+        "HDB has rules on where outdoor units go, usually the aircon ledge, and on drilling and trunking. Follow HDB's guidelines and use an installer familiar with them."
+      ]
+    ],
+    "image_alt": "A technician seen from behind fitting a new white wall-mounted aircon unit above a bedroom window",
+    "modified": "2027-01-01"
+  },
+  {
+    "slug": "aircon-trunking",
+    "title": "Aircon trunking: what it is, price per foot, and replacement",
+    "seo_title": "Aircon trunking in Singapore: price per foot and replacement",
+    "description": "What aircon trunking is, typical Singapore prices per foot, when it needs replacing, and how to keep it neat in an HDB flat.",
+    "lead": "Aircon trunking in Singapore usually costs S$8 to S$15 per foot for standard PVC casing, installed. It is the plastic channel that covers the copper pipes, drain pipe and cable between the indoor and outdoor units. It is usually replaced when a new aircon is installed, or when it has yellowed, cracked or come loose.",
+    "category": "Installation",
+    "date": "2027-01-05",
+    "wa_msg": "I'd like a quote for aircon trunking. Rough length, and my area:",
+    "faq": [
+      [
+        "How much does aircon trunking cost per foot in Singapore?",
+        "Usually S$8 to S$15 per foot for standard PVC trunking, installed. Larger trunking for multiple pipe sets costs more. Your price is confirmed on quote."
+      ],
+      [
+        "Can I reuse my old aircon trunking with a new aircon?",
+        "Sometimes, if it is large enough for the new pipes, firmly fixed and not discoloured. Many installers replace it because new piping is fitted at the same time."
+      ],
+      [
+        "Can aircon trunking be painted?",
+        "Yes. PVC trunking can be painted to match the wall with the right primer, which helps it blend in. Ask your painter to include it when the room is repainted."
+      ],
+      [
+        "Can aircon pipes be concealed instead of using trunking?",
+        "In some renovations the pipes are hidden in a false ceiling or wall. It looks neater but makes later repairs harder and costs more. Check HDB's guidelines before hacking walls."
+      ]
+    ],
+    "image_alt": "White PVC aircon trunking running along the top of a painted HDB bedroom wall to a wall-mounted unit",
+    "modified": "2027-01-05"
+  },
+  {
+    "slug": "aircon-filter-cleaning",
+    "title": "How to clean your aircon filter, and how often",
+    "seo_title": "Aircon filter cleaning in Singapore: how to clean it and how often",
+    "description": "How to clean a split aircon filter safely in five minutes, how often to do it in Singapore, when a filter needs replacing, and what servicing adds on top.",
+    "lead": "Cleaning an aircon filter takes about five minutes and costs nothing: slide out the mesh filters, rinse them under a tap, let them dry, and slide them back. In Singapore, do it every two to four weeks if you use the aircon daily. Replacement filters cost about S$10 to S$40 if yours are torn or brittle.",
+    "category": "Servicing",
+    "date": "2027-01-12",
+    "wa_msg": "I'd like my aircon serviced. Number of units and my area:",
+    "faq": [
+      [
+        "How often should I clean my aircon filter?",
+        "Every two to four weeks if you run the aircon every day, and monthly for night-only use. Homes near construction or a main road need it more often."
+      ],
+      [
+        "Can I wash the aircon filter with soap?",
+        "Yes, with mild dish soap and lukewarm water and a soft brush. Avoid hot water, bleach and harsh scrubbing, which can warp or tear the mesh."
+      ],
+      [
+        "Is cleaning the filter enough instead of servicing?",
+        "No. The filter only catches dust before the coil. Servicing also cleans the coil, blower, drain tray and pipe, and the outdoor unit, which you cannot reach yourself."
+      ],
+      [
+        "When should I replace the aircon filter?",
+        "When the mesh is torn, brittle or warped and no longer sits flat. Replacement filters for most brands cost about S$10 to S$40."
+      ]
+    ],
+    "image_alt": "Gloved hands rinsing a dusty aircon mesh filter under a running tap over a sink",
+    "modified": "2027-01-12"
+  },
+  {
+    "slug": "aircon-musty-smell",
+    "title": "Aircon musty smell: causes and how to get rid of it",
+    "seo_title": "Aircon musty or smelly in Singapore: causes and cleaning cost",
+    "description": "Why your aircon smells musty, sour or like a drain, what you can do yourself, and which cleaning fixes it, with typical Singapore prices.",
+    "lead": "A musty aircon smell almost always comes from mould and bacteria growing in the damp coil, drain tray and blower wheel. Cleaning the filters helps a little; a chemical wash at S$60 to S$100 per unit usually removes the smell, and a chemical overhaul at S$120 to S$200 is needed when it keeps coming back.",
+    "category": "Servicing",
+    "date": "2027-01-19",
+    "wa_msg": "my aircon smells musty. Number of units and my area:",
+    "faq": [
+      [
+        "Why does my aircon smell musty?",
+        "The indoor unit stays damp from condensation. Dust that gets past the filter feeds mould and bacteria on the coil, in the drain tray and on the blower wheel, and the air carries the smell into the room."
+      ],
+      [
+        "How do I get rid of the musty smell in my aircon?",
+        "Clean the filters and run the unit in fan mode for 30 minutes after cooling to dry it. If the smell stays, the coil and blower need a chemical wash, or an overhaul if it returns quickly."
+      ],
+      [
+        "Is a smelly aircon harmful?",
+        "Mould spores can irritate people with allergies, asthma or sensitive airways. It is worth cleaning properly, especially in a bedroom."
+      ],
+      [
+        "Why does my aircon smell like a drain or sewage?",
+        "Usually the drain pipe or tray holds stagnant water, or the drain pipe runs near a floor trap that has dried out. Have the drain flushed and check nearby floor traps hold water."
+      ]
+    ],
+    "image_alt": "Close view of a wall-mounted aircon's blower wheel with dark mould spots on the blades",
+    "modified": "2027-01-19"
+  },
+  {
+    "slug": "aircon-electricity-cost",
+    "title": "How much electricity does an aircon use in Singapore?",
+    "seo_title": "Aircon electricity cost in Singapore: how much per hour and month",
+    "description": "How much electricity an aircon uses in Singapore, what it costs per hour and per month at the SP Group tariff, and the habits that bring the bill down.",
+    "lead": "A typical 12,000 BTU inverter aircon in a Singapore bedroom uses about 0.6 to 1 kWh per hour while cooling. At SP Group's household tariff of 31.16 cents per kWh including GST (October to December 2026), eight hours a night for a month costs roughly S$45 to S$75.",
+    "category": "Running costs",
+    "date": "2027-01-26",
+    "wa_msg": "I'd like my aircon checked so it runs more efficiently. Number of units and my area:",
+    "faq": [
+      [
+        "How much does it cost to run an aircon for one hour in Singapore?",
+        "For a typical bedroom inverter unit, roughly 19 to 31 cents an hour at 31.16 cents per kWh including GST. Older non-inverter units and larger living room units cost more."
+      ],
+      [
+        "How much does aircon add to the monthly bill?",
+        "One bedroom unit run eight hours a night adds roughly S$45 to S$75 a month. Two or three units run nightly can easily add S$100 to S$200."
+      ],
+      [
+        "Does 25 degrees really save money?",
+        "Yes. Each degree higher reduces the work the compressor does. NEA recommends setting the aircon at 25 degrees Celsius or higher, and using a fan alongside it."
+      ],
+      [
+        "Is it cheaper to leave the aircon on all day?",
+        "Not for most homes. Inverter units are efficient at holding a temperature, but cooling an empty home all day still uses more energy than cooling it when you need it."
+      ]
+    ],
+    "image_alt": "An aircon remote control showing 25 degrees, held in front of a wall-mounted unit in a bedroom",
+    "modified": "2027-01-26"
   }
 ]
