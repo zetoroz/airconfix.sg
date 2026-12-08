@@ -270,6 +270,36 @@
     "modified": "2027-01-05"
   },
   {
+    "slug": "aircon-chemical-overhaul",
+    "title": "Aircon chemical overhaul: what it involves, price and when you need one",
+    "seo_title": "Aircon chemical overhaul in Singapore: price, process and when it is worth it",
+    "description": "What an aircon chemical overhaul involves step by step, the typical Singapore price per unit, how it differs from a chemical wash, and when replacing the unit makes more sense.",
+    "lead": "An aircon chemical overhaul in Singapore usually costs S$120 to S$200 per wall-mounted indoor unit. The unit is taken off the wall, stripped down, and the coil, blower wheel and tray are soaked and washed. It is the deepest clean an aircon can get, meant for units with mould, black specks or leaks that a chemical wash has not fixed.",
+    "category": "Servicing",
+    "date": "2027-01-08",
+    "wa_msg": "I'd like a quote for a chemical overhaul. Number of units, and my area:",
+    "faq": [
+      [
+        "How much is an aircon chemical overhaul in Singapore?",
+        "Usually S$120 to S$200 per wall-mounted indoor unit. Ceiling cassette units and very dirty or hard-to-reach units cost more. Your price is confirmed on quote."
+      ],
+      [
+        "What is the difference between a chemical wash and a chemical overhaul?",
+        "A chemical wash cleans the coil and blower with the unit still on the wall. An overhaul takes the indoor unit down and strips it apart so every part, including the blower wheel and tray, can be soaked and scrubbed."
+      ],
+      [
+        "How long does a chemical overhaul take?",
+        "Usually about 1.5 to 3 hours per indoor unit, depending on the model and how dirty it is."
+      ],
+      [
+        "How often do I need a chemical overhaul?",
+        "Most units do not need one regularly. General servicing every 3 to 4 months, plus a chemical wash about once a year, keeps most units clean. An overhaul is for units that were neglected or still smell after a wash."
+      ]
+    ],
+    "image_alt": "An aircon indoor unit taken down and stripped on a drop sheet, with the blower wheel and front panel laid out beside it",
+    "modified": "2027-01-08"
+  },
+  {
     "slug": "aircon-filter-cleaning",
     "title": "How to clean your aircon filter, and how often",
     "seo_title": "Aircon filter cleaning in Singapore: how to clean it and how often",
@@ -298,6 +328,36 @@
     ],
     "image_alt": "Gloved hands rinsing a dusty aircon mesh filter under a running tap over a sink",
     "modified": "2027-01-12"
+  },
+  {
+    "slug": "aircon-water-pump",
+    "title": "Aircon water pump: when you need one, price, and fixing a noisy or faulty pump",
+    "seo_title": "Aircon water pump in Singapore: installation price and common faults",
+    "description": "When an aircon needs a condensate water pump, what installing or replacing one costs in Singapore, and what to check when a pump is noisy or the unit starts leaking.",
+    "lead": "An aircon needs a water pump when its drain pipe cannot slope down to an outlet, usually because the indoor unit is far from the window or below the drain point. Installing a pump in Singapore typically costs S$150 to S$300, and replacing a failed one S$120 to S$250. A pump that fails usually shows up as water leaking from the indoor unit.",
+    "category": "Repairs",
+    "date": "2027-01-15",
+    "wa_msg": "I have an issue with my aircon water pump. My area is:",
+    "faq": [
+      [
+        "Does every aircon need a water pump?",
+        "No. Most wall-mounted units in HDB flats drain by gravity through a sloping pipe. A pump is only needed where the pipe cannot slope downwards all the way, or for some ceiling cassette units."
+      ],
+      [
+        "How much does an aircon water pump cost in Singapore?",
+        "Usually S$150 to S$300 to supply and install one, and S$120 to S$250 to replace a failed pump. Your price is confirmed on quote."
+      ],
+      [
+        "Why is my aircon water pump noisy?",
+        "A humming or rattling pump is often running dry, has slime in it, or is loose in its mounting. Servicing with a pump clean usually quietens it. A grinding noise can mean the pump is failing."
+      ],
+      [
+        "How long does an aircon water pump last?",
+        "Often several years with regular servicing. Pumps that are never cleaned fill with slime and fail sooner."
+      ]
+    ],
+    "image_alt": "A small white condensate pump connected to aircon drain hose inside white PVC trunking below a wall-mounted unit",
+    "modified": "2027-01-15"
   },
   {
     "slug": "aircon-musty-smell",
@@ -330,6 +390,36 @@
     "modified": "2027-01-19"
   },
   {
+    "slug": "aircon-condenser-cleaning",
+    "title": "Aircon condenser cleaning: why the outdoor unit matters and what it costs",
+    "seo_title": "Aircon condenser cleaning in Singapore: outdoor unit wash and price",
+    "description": "Why a dirty aircon condenser makes the whole system cool weakly and cost more to run, what condenser cleaning costs in Singapore, and the safety rules for HDB aircon ledges.",
+    "lead": "Cleaning an aircon outdoor unit, or condenser, in Singapore usually costs S$30 to S$60 for a water wash and S$60 to S$120 for a chemical wash. A dirty condenser cannot release heat, so the system cools weakly, runs longer and uses more electricity. It is worth cleaning once or twice a year, more often near roads or construction.",
+    "category": "Servicing",
+    "date": "2027-01-22",
+    "wa_msg": "I'd like a quote to clean my aircon outdoor unit. Number of units, and my area:",
+    "faq": [
+      [
+        "How much does aircon condenser cleaning cost in Singapore?",
+        "Usually S$30 to S$60 per outdoor unit for a water wash, and S$60 to S$120 for a chemical wash of the condenser coil. Hard-to-reach units cost more. Your price is confirmed on quote."
+      ],
+      [
+        "How often should the aircon outdoor unit be cleaned?",
+        "Once or twice a year for most flats. Units facing a busy road, a construction site or trees may need it every few months."
+      ],
+      [
+        "Is outdoor unit cleaning included in general servicing?",
+        "Often only a quick check and rinse. Ask whether the condenser coil is actually washed, because many servicing packages focus on the indoor units."
+      ],
+      [
+        "Can I clean the outdoor unit myself?",
+        "Not safely in most HDB flats. The unit sits on a ledge outside the window, and leaning out to reach it is dangerous. Leave it to a technician with the right safety equipment."
+      ]
+    ],
+    "image_alt": "A white aircon condenser on an HDB aircon ledge being rinsed with a water jet through its rear fins",
+    "modified": "2027-01-22"
+  },
+  {
     "slug": "aircon-electricity-cost",
     "title": "How much electricity does an aircon use in Singapore?",
     "seo_title": "Aircon electricity cost in Singapore: how much per hour and month",
@@ -358,5 +448,35 @@
     ],
     "image_alt": "An aircon remote control showing 25 degrees, held in front of a wall-mounted unit in a bedroom",
     "modified": "2027-01-26"
+  },
+  {
+    "slug": "inverter-vs-non-inverter-aircon",
+    "title": "Inverter vs non-inverter aircon: which one saves money in Singapore",
+    "seo_title": "Inverter vs non-inverter aircon in Singapore: running cost and price",
+    "description": "How inverter and non-inverter aircons differ, which one costs less to run in a Singapore flat, what the NEA energy ticks mean, and when a non-inverter still makes sense.",
+    "lead": "An inverter aircon slows its compressor down once the room is cool, instead of switching on and off like a non-inverter. In Singapore, where aircons run for long hours, an inverter unit usually uses noticeably less electricity and keeps the room at a steadier temperature. Almost every new aircon sold here today is an inverter, because NEA's minimum efficiency standards rule out most older designs.",
+    "category": "Running costs",
+    "date": "2027-01-29",
+    "wa_msg": "I'm thinking of replacing my aircon and would like a quote. Number of rooms, and my area:",
+    "faq": [
+      [
+        "Is an inverter aircon worth it in Singapore?",
+        "Usually yes. Aircons here run for many hours, often every night, which is exactly when an inverter saves the most electricity compared with an on-off unit."
+      ],
+      [
+        "Can I still buy a non-inverter aircon in Singapore?",
+        "Choice is very limited. NEA's minimum energy performance standards for air-conditioners have been raised over the years, and most new units sold are inverter models."
+      ],
+      [
+        "Does an inverter aircon cost more to service or repair?",
+        "General servicing costs the same. Repairs to the inverter control board can cost more than a simple non-inverter part, which is one reason regular servicing matters."
+      ],
+      [
+        "Should I replace a working non-inverter aircon?",
+        "Not just for the sake of it. If it still cools well and rarely breaks down, run it. When it needs a major repair such as a compressor, putting that money towards an efficient inverter system usually makes more sense."
+      ]
+    ],
+    "image_alt": "A white wall-mounted aircon unit in a bright HDB bedroom, with sunlight on the wall below it",
+    "modified": "2027-01-29"
   }
 ]
